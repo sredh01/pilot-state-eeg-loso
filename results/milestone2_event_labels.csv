@@ -1,0 +1,2 @@
+task,model,protocol,accuracy,macro_f1,majority_baseline
+event,hgb,LOSO,0.642495784148398,0.32217333159678696,0.5855817875210793
